@@ -1,4 +1,4 @@
-# SQL Runner - 2026-12-10
+# SQL Runner - 2026-12-09
 
 Covers: **1 Easy, 2 Medium** &nbsp;|&nbsp; Passed: **2 / 3** &nbsp;|&nbsp; Failed: **1**
 

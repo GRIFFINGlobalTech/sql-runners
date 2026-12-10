@@ -2,7 +2,7 @@
 
 | Field      | Value |
 |------------|-------|
-| Date       | 2026-12-10 |
+| Date       | 2026-12-09 |
 | Difficulty | Easy |
 | Link       | [LeetCode](https://leetcode.com/problems/combine-two-tables/) |
 | Dialect    | MySQL |

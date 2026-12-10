@@ -2,7 +2,7 @@
 
 | Field      | Value |
 |------------|-------|
-| Date       | 2026-12-10 |
+| Date       | 2026-12-09 |
 | Difficulty | Medium |
 | Link       | [LeetCode](https://leetcode.com/problems/second-highest-salary/) |
 | Dialect    | MySQL |
